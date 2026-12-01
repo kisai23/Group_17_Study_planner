@@ -96,7 +96,7 @@ class _AddGoalScreenState extends State<AddGoalScreen> {
           children: [
             TextField(
               controller: subjectController,
-              decoration: const InputDecoration(labelText: 'Subject'),
+              decoration: const InputDecoration(labelText: 'course'),
             ),
             TextField(
               controller: hoursController,
@@ -193,7 +193,7 @@ class _HomeScreenState extends State<HomeScreen> {
         goals.add(result);
       });
 
-      showMessage('Goal saved in MySQL successfully.');
+      showMessage('Goal saved successfully.');
     } catch (e) {
       showMessage('Could not save goal: $e');
     }
